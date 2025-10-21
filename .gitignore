@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+voting-dapp/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Foundry
+VvotingContract/cache/
+VvotingContract/out/
+VvotingContract/broadcast/
+
+# Next.js
+voting-dapp/.next/
+voting-dapp/out/
+
+# OS
+.DS_Store
+Thumbs.db

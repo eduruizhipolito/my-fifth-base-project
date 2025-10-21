@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@coinbase/onchainkit": "^1.1.1",
+    "@tanstack/react-query": "^5.90.5",
+    "lucide-react": "^0.546.0",
+    "sonner": "^2.0.7",
+    "viem": "^2.38.3",
+    "wagmi": "^2.18.1"
+  }
+}
